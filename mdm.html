@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MDM - Young GSM</title>
+    <style>
+        :root {
+            --accent: #0b74de;
+            --muted: #666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 4px 1px rgba(196, 7, 7, 0.2);
+        }
+
+        /* Added logo styling */
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .header-logo img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+            /* removed border-radius: 50%; */
+        }
+
+        .header-title h1 {
+            margin: 0;
+            font-size: 25px;
+            color: #fff;
+        }
+
+        .header-title p {
+            margin: 2px 0 0 0;
+            font-size: 15px;
+            color: #ccc;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px 20px;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .section h1 {
+            font-size: 34px;
+        }
+
+        .section h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #440e0e;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 10px;
+        }
+
+        .section h3 {
+            font-size: 19px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .section li {
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            font-size: 16px;
+        }
+
+        .section li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .section p {
+            margin: 15px 5px;
+            color: #063512;
+            line-height: 1.8;
+            font-size: 18px;
+        }
+
+        /* Image styling for drive resource cards */
+        .drive-links .value-card {
+            display: inline-block;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .drive-links .value-card img {
+            width: 110px;      /* thumbnail width */
+            height: auto;      /* keep aspect ratio */
+            max-height: 80px;  /* prevent very tall images */
+            object-fit: cover;
+            border-radius: 6px;
+            flex-shrink: 0;
+            margin-top: 8px;
+        }
+
+        /* stack vertically on small screens */
+        @media (max-width: 480px) {
+            .drive-links .value-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .drive-links .value-card img {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+// ...existing code... /* Image styling for drive resource cards */
+
+        .footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Updated header with logo -->
+    <header>
+        <a href="index.html" class="header-logo">
+            <img src="logo.png" alt="Young GSM Logo">
+            <div class="header-title">
+                <h1>Young GSM</h1>
+                <p>Mobile Repair & Resources</p>
+            </div>
+        </a>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="mdm.html">MDM</a>
+        <a href="office.html">Office</a>
+        <a href="activation.html">Activation</a>
+        <a href="testpoint.html">Test Point</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="cracktool.html">Crack Tool</a>
+        <a href="bypass.html">Bypass</a>
+        <a href="solution.html">Solution</a>
+    </nav>
+
+    <div class="section">
+        <h1>MDM (Mobile Device Management)</h1>
+       
+    <!-- ADD THIS GOOGLE DRIVE LINKS SECTION -->
+    <h2>Google Drive Resources</h2>
+    <p>Direct links to Google Drive files and folders related to MDM. Click to open.</p>
+    <div class="drive-links" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:12px 0;">
+        <a class="value-card" href="https://drive.google.com/file/d/1uFgYT4ysXRHd02fVsnyGitFJH1YoKMLL/view?usp=drive_link" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#077678;">(Samsung)SM-A042F U6 Preloader enable file.Zip</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="smA04.jpeg" alt="Samsung SM-A042F U6">
+        </a>
+            
+        <a class="value-card" href="https://drive.google.com/file/d/1vMhJFtDBHIPFWP_iOuT2e0lDVMfk01eJ/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#0c7db9;">Samsung A065F U5 KNOX OFF</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="smA065.jpeg" alt="Samsung A065F U5">
+        </a>
+        <a class="value-card" href="https://drive.google.com/file/d/1Kr6Gm-Qk_pbQTR8L3P0ZcakM060Fp6T3/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#0c7db9;">Samsung A065F u4 Preloader enable file</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="smA065.jpeg" alt="Samsung A065F U4">
+        </a>
+        
+        <a class="value-card" href="https://www.mediafire.com/file/t6lpgva9t9hf8cj/X6531-U-OP-20250103V2922+PERMANENT+MDM+FILE.7z/file" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#077678;">Infinix Hot 50i</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="hot50i.jpeg" alt="Infinix Hot 50i">
+        </a>
+        <a class="value-card" href="https://drive.google.com/file/d/129zMtUe9qWUCHUR6J-S7fcQpiLgJ-xLs/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#077678;">Nokia c31.zip</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="nokiac31.jpeg" alt="Nokia C31">
+        </a> 
+        <a class="value-card" href="https://drive.google.com/file/d/1EmVFFhOVVK1G-Jn4-w1k3eggOtMqb4qo/view?usp=drive_link" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#077678;">HMD X2,X20  V470 PERMANENT MDM File.zip</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="tecno10c.jpeg" alt="Tecno Spark 10C">
+        </a>     
+        
+
+
+        <!-- Duplicate the <a> block per link you want to add -->
+    </div>
+    <!-- /END ADDITION -->
+
+        <h3>Enterprise Solutions</h3>
+        <p>Comprehensive MDM profiles and documentation for authorized enterprise management:</p>
+        <ul>
+            <li>Samsung Knox MDM Configuration</li>
+            <li>Apple MDM Enrollment Profiles</li>
+            <li>Google Enterprise Management</li>
+            <li>Device security policies</li>
+            <li>Remote device management tools</li>
+            <li>Multi-platform device oversight</li>
+            <li>Security compliance standards</li>
+            <li>User and device provisioning</li>
+        </ul>
+        <h3>Implementation Guide</h3>
+        <p>Step-by-step procedures for setting up MDM solutions in enterprise environments:</p>
+        <ul>
+            <li>Server configuration and setup</li>
+            <li>Device enrollment process</li>
+            <li>Policy deployment and management</li>
+            <li>Security certificate installation</li>
+            <li>Monitoring and reporting</li>
+            <li>Compliance verification</li>
+        </ul>
+    </div>
+
+    <footer class="footer">
+        <p>© 2025 Young GSM. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

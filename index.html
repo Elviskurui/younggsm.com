@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Young GSM — Mobile Repair & Resources</title>
+    <style>
+        :root {
+            --accent: #0b74de;
+            --muted: #666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(223, 5, 5, 0.2);
+        }
+
+        /* Added logo styling */
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .header-logo img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+            /* removed border-radius: 50% */
+        }
+
+        .header-title h1 {
+            margin: 0;
+            font-size: 25px;
+            color: #fff;
+        }
+
+        .header-title p {
+            margin: 2px 0 0 0;
+            font-size: 15px;
+            color: #ccc;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px 20px;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            position: relative;
+        }
+         /* active link color */
+       nav a.active { color: var(--accent); }
+
+       /* indicator bar that slides between links */
+       .nav-indicator {
+           position: absolute;
+           height: 3px;
+           background: var(--accent);
+           bottom: 6px;
+           left: 0;
+           width: 0;
+           border-radius: 2px;
+           transition: left .2s ease, width .2s ease;
+           pointer-events: none;
+       }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background-color: #f9f9f9;
+            margin-bottom: 40px;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+            color: #111;
+        }
+
+        .hero p {
+            font-size: 30px;
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .sections {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-card {
+            background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .section-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+        }
+
+        .section-card h3 {
+            font-size: 26px;
+            margin-bottom: 15px;
+            color: #111;
+        }
+
+        .section-card p {
+            color: var(--muted);
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .section-card a {
+            display: inline-block;
+            background-color: var(--accent);
+            color: #fff;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        .section-card a:hover {
+            background-color: #0a5cb8;
+        }
+
+        footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #333;
+        }
+
+        footer p {
+            margin: 5px 0;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Updated header with logo -->
+    <header>
+        <a href="index.html" class="header-logo">
+            <img src="logo.png" alt="Young GSM Logo">
+            <div class="header-title">
+                <h1>Young GSM</h1>
+                <p>Mobile Repair & Resources</p>
+            </div>
+        </a>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="mdm.html">MDM</a>
+        <a href="office.html">Office</a>
+        <a href="activation.html">Activation</a>
+        <a href="testpoint.html">Test Point</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="cracktool.html">Crack Tool</a>
+        <a href="bypass.html">Bypass</a>
+        <a href="solution.html">Solution</a>
+         <span class="nav-indicator" aria-hidden="true"></span>
+    </nav>
+       <script>
+    // highlight/indicator for nav links: sets active on load and moves when clicking
+    document.addEventListener('DOMContentLoaded', function () {
+        const nav = document.querySelector('nav');
+        if (!nav) return;
+        const links = Array.from(nav.querySelectorAll('a'));
+        const indicator = nav.querySelector('.nav-indicator');
+
+        function moveToLink(link) {
+            if (!link) return;
+            links.forEach(l => l.classList.remove('active'));
+            link.classList.add('active');
+            // use offsetLeft/offsetWidth to position relative to nav
+            indicator.style.left = link.offsetLeft + 'px';
+            indicator.style.width = link.offsetWidth + 'px';
+        }
+
+        // initial activation: match current URL to href
+        let matched = links.find(l => {
+            const href = l.getAttribute('href');
+            try { return location.pathname.endsWith(href) || location.href.includes(href); } catch { return false; }
+        });
+        if (!matched) matched = links[0];
+        moveToLink(matched);
+         // animate on click (navigation will follow, highlight shows immediately)
+        links.forEach(l => l.addEventListener('click', () => moveToLink(l)));
+
+        // reposition indicator on resize
+        window.addEventListener('resize', () => {
+            const active = nav.querySelector('a.active');
+            if (active) {
+                indicator.style.left = active.offsetLeft + 'px';
+                indicator.style.width = active.offsetWidth + 'px';
+            }
+        });
+    });
+    </script>
+
+    <div class="hero">
+        <h1>Welcome to Young GSM</h1>
+        <p>Your trusted source for mobile device repair information, firmware, and technical resources</p>
+    </div>
+
+    <div class="sections">
+        <div class="section-card">
+            <h3>Services</h3>
+            <p>We provide comprehensive resources for mobile device maintenance, repair guides, firmware updates, and technical solutions for all major devices.</p>
+            <a href="services.html">Learn More</a>
+        </div>
+
+        <div class="section-card">
+            <h3>About Us</h3>
+            <p>Young GSM is dedicated to providing legitimate and authorized support for mobile device repair professionals and enthusiasts worldwide.</p>
+            <a href="about.html">Learn More</a>
+        </div>
+
+        <div class="section-card">
+            <h3>Contact</h3>
+            <p>Have questions or need support? Get in touch with our team for assistance with your mobile device repair needs and technical inquiries.</p>
+            <a href="contact.html">Learn More</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Young GSM. All rights reserved.</p>
+        <p>Providing legitimate mobile device repair resources and support</p>
+        <p><a href="#privacy">Privacy Policy</a> | <a href="#terms">Terms of Service</a></p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Point - Young GSM</title>
+    <style>
+        :root {
+            --accent: #0b74de;
+            --muted: #666;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', 'Arial', sans-serif;
+            background-color: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #111;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            box-shadow: 0 4px 12px rgba(195, 11, 11, 0.2);
+        }
+
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .header-logo img {
+            height: 50px;
+            width: 50px;
+            object-fit: contain;
+            /* removed border-radius: 50%; */
+        }
+
+        .header-title h1 {
+            margin: 0;
+            font-size: 25px;
+            color: #fff;
+        }
+
+        .header-title p {
+            margin: 2px 0 0 0;
+            font-size: 15px;
+            color: #ccc;
+        }
+
+        nav {
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 12px 20px;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .section h1 {
+            font-size: 32px;
+            margin-bottom: 15px;
+        }
+        .section h2 {
+            font-size: 28px;
+            margin-bottom: 20px;
+            color: #4d0b0b;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 10px;
+        }
+
+        .section h3 {
+            font-size: 18px;
+            margin-top: 12px;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .section ul {
+            list-style: circle;
+            padding: 10px 0 0 20px;
+        }
+
+        .section li {
+            padding: 8px 0;
+            padding-left: 20px;
+            position: relative;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .section li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        .section p {
+            margin: 15px 0;
+            color: #555;
+            line-height: 1.8;
+            font-size: 16px;
+        }
+        /* Image styling for drive resource cards */
+        .drive-links .value-card {
+            display: inline-block;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .drive-links .value-card img {
+            width: 110px;      /* thumbnail width */
+            height: auto;      /* keep aspect ratio */
+            max-height: 80px;  /* prevent very tall images */
+            object-fit: cover;
+            border-radius: 6px;
+            flex-shrink: 0;
+            margin-top: 8px;
+        }
+        /* stack vertically on small screens */
+        @media (max-width: 480px) {
+            .drive-links .value-card {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .drive-links .value-card img {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            box-shadow: 0 -4px 12px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                gap: 10px;
+            }
+
+            nav a {
+                font-size: 0.85rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="header-logo">
+            <img src="logo.png" alt="Young GSM Logo">
+            <div class="header-title">
+                <h1>Young GSM</h1>
+                <p>Mobile Repair & Resources</p>
+            </div>
+        </a>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="categories.html">Categories</a>
+        <a href="mdm.html">MDM</a>
+        <a href="office.html">Office</a>
+        <a href="activation.html">Activation</a>
+        <a href="testpoint.html">Test Point</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="cracktool.html">Crack Tool</a>
+        <a href="bypass.html">Bypass</a>
+        <a href="solution.html">Solution</a>
+    </nav>
+
+    <div class="section">
+        <h1>Hardware Test Points</h1>
+        <!-- ADD THIS GOOGLE DRIVE LINKS SECTION -->
+    <h2>Google Drive Resources</h2>
+    <p>Direct links to Google Drive files and folders related to MDM. Click to open.</p>
+    <div class="drive-links" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin:12px 0;">
+        <a class="value-card" href="https://drive.google.com/file/d/1RIE3wQ6KtJggeyDzrg-YIrl2YKIuaRuo/view?usp=drivesdk" target="_blank" rel="noopener noreferrer" style="text-decoration:none;">
+            <h3 style="margin:0 0 8px 0; color:#077678;">Nokia c22 v66.zip</h3>
+            <p style="color:var(--muted); margin:0;">Short description of this resource.</p>
+            <img src="nokiac22.jpeg" alt="c22 v60">
+        </a>
+     <br/>
+        <h3>Device Testing Procedures</h3>
+        <p>Comprehensive hardware test point documentation for authorized technicians:</p>
+        <ul>
+            <li>Battery test points and connections</li>
+            <li>Power supply verification procedures</li>
+            <li>Display and touch screen testing</li>
+            <li>Audio and speaker diagnostics</li>
+            <li>Camera and sensor calibration</li>
+            <li>Memory and storage verification</li>
+            <li>Network and connectivity checks</li>
+            <li>Button and input response testing</li>
+        </ul>
+        <h3>Supported Device Models</h3>
+        <ul>
+            <li>Samsung Galaxy A, S, and Note series</li>
+            <li>Apple iPhone 12-15 models</li>
+            <li>Xiaomi Mi and Redmi series</li>
+            <li>Huawei P and Mate series</li>
+            <li>OnePlus flagship models</li>
+            <li>Other mainstream Android devices</li>
+        </ul>
+    </div>
+
+    <footer>
+        <p>© 2025 Young GSM. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
